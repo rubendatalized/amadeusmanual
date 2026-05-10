@@ -1,0 +1,8 @@
+data/*
+!data/.gitkeep
+src/__pycache__
+config/
+nofareonroute.txt
+request_help.txt
+request_test.py
+TODO.txt

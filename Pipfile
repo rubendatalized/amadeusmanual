@@ -1,0 +1,25 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+requests = "*"
+openpyxl = "*"
+pyodbc = "*"
+redshift-connector = "*"
+pendulum = "*"
+boto3 = "*"
+mysql-connector-python = "*"
+pyinstaller = "*"
+psycopg2 = "*"
+pyautogui = "*"
+pandas = "*"
+playwright = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.10"
